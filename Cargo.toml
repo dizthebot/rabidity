@@ -22,6 +22,14 @@ path = "src/bin/compliance_corpus.rs"
 name = "tool_corpus"
 path = "src/bin/tool_corpus.rs"
 
+[[bin]]
+name = "blackfang_verify"
+path = "src/bin/blackfang_verify.rs"
+
+[[bin]]
+name = "blackfang_corpus"
+path = "src/bin/blackfang_corpus.rs"
+
 [dependencies]
 anyhow = "1"
 chrono = { version = "0.4", features = ["serde"] }
